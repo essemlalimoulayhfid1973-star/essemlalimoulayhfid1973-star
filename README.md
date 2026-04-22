@@ -1,16 +1,19 @@
-## Hi there 👋
+# 🧶 مرحباً بكم في الملف الشخصي لتعاونية النسيج الممتاز!
 
-<!--
-**essemlalimoulayhfid1973-star/essemlalimoulayhfid1973-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌟 من نحن؟
+نحن **تعاونية النسيج الممتاز** (Excellente Coopérative Textile)، مقرنا في قلب **أمزميز، إقليم الحوز**. نجمع بين أصالة الحرفة التقليدية وقوة الابتكار الرقمي لدعم أكثر من **500 صانعة تقليدية** في جبال الأطلس.
 
-Here are some ideas to get you started:
+### 🚀 رؤيتنا الرقمية
+نقوم بتطوير وإدارة منصة [Tisaj.com](https://tisaj.com) لتكون جسراً يربط الزربية الأمازيغية والمنسوجات اليدوية بالعالم أجمع.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ مهاراتنا في المشروع
+* **التجارة الإلكترونية:** بناء المتاجر، أنظمة الدفع العالمية (Stripe)، وإدارة الخدمات اللوجستية.
+* **التكنولوجيا الاجتماعية:** استخدام البرمجة لتعزيز الدخل العادل للصانعات التقليديات.
+* **التعريب:** دعم اللغات (العربية، الأمازيغية/تيفيناغ، الفرنسية، والإنجليزية).
+
+### 📍 رسالة من أمزميز
+كل خيط نسيج ننتجه يحمل قصة صمود وإبداع. نحن هنا لنحول التراث إلى نجاح رقمي مستدام.
+
+---
+📫 **تواصلوا معنا مباشرة:**
+[💬 واتساب التعاونية(https://wa.me/212 639674902)| [📸 إنستغرام](https://www.instagram.com/fthhmdn4) | [🔵 فيسبوك](https://www.facebook.com/t.awnyt.alnsyj.almmtaz)
